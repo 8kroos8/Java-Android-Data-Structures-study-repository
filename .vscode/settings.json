@@ -1,0 +1,25 @@
+{
+  "java.jdt.ls.java.home": "D:/jdk21",
+  "java.configuration.runtimes": [
+    {
+      "name": "JavaSE-21",
+      "path": "D:/jdk21",
+      "default": true
+    }
+  ],
+  "java.import.maven.enabled": true,
+  "terminal.integrated.env.windows": {
+    "JAVA_HOME": "D:/jdk21",
+    "JDK_JAVA_OPTIONS": null,
+    "PATH": "D:/jdk21/bin;${env:PATH}"
+  },
+  "files.encoding": "utf8",
+  "editor.inlineSuggest.enabled": false,
+  "editor.snippetSuggestions": "top",
+  "editor.suggestSelection": "recentlyUsedByPrefix",
+  "editor.suggest.localityBonus": true,
+  "java.completion.matchCase": "off",
+  "java.completion.chain.enabled": true,
+  "java.completion.postfix.enabled": true,
+  "java.completion.guessMethodArguments": "off"
+}

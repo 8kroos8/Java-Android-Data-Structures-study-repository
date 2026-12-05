@@ -1,0 +1,15 @@
+# Compiled class files
+*.class
+
+# Package / build outputs
+*.jar
+*.war
+*.ear
+target/
+build/
+out/
+.gradle/
+
+# OS metadata
+.DS_Store
+Thumbs.db
